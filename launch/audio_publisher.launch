@@ -1,0 +1,3 @@
+<launch>
+    <node pkg="audio_streamer" type="audio_publisher.py" name="audio_publisher" output="screen" />
+</launch>
